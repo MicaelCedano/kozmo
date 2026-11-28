@@ -8,6 +8,11 @@ import { ColorSelector } from "@/components/ColorSelector";
 import { ProductSpecifications } from "@/components/ProductSpecifications";
 import { modelNames, product } from "@/lib/product";
 
+const whatsappContacts = [
+  { number: "17863320806", label: "+1 786 332 0806" },
+  { number: "16476278638", label: "+1 647 627 8638" },
+];
+
 export default function Home() {
   return <main id="inicio">
     <MotionDirector />
@@ -30,7 +35,28 @@ export default function Home() {
         <figure data-reveal><div className="model-photo"><Image src="/images/kozmo/normal-azul.png" alt={`Vista posterior de ${modelNames.ultra} azul`} fill sizes="(max-width: 700px) 100vw, 45vw" /></div><figcaption><span>{modelNames.ultra}</span><span>Azul</span></figcaption></figure>
       </div>
     </section>
-    <section id="contacto" className="closing dark section-pad"><div data-reveal><span className="index">KOZMO PAD / KOZMO PAD ULTRA</span><h2>Una nueva forma<br />de verlo todo.</h2></div><ProductImage name="closing" className="closing-photo" /><div className="contact" data-reveal><h3>KOZMO PAD Y PAD ULTRA</h3><p>Próximamente podrás consultar por WhatsApp.</p><span className="disabled-button" aria-disabled="true">Consultar por WhatsApp <span aria-hidden="true">↗</span></span></div></section>
+    <section id="contacto" className="closing dark section-pad">
+      <div data-reveal><span className="index">KOZMO PAD / KOZMO PAD ULTRA</span><h2>Una nueva forma<br />de verlo todo.</h2></div>
+      <ProductImage name="closing" className="closing-photo" />
+      <div className="contact" data-reveal>
+        <h3>KOZMO PAD Y PAD ULTRA</h3>
+        <p>Consulta por WhatsApp</p>
+        <div className="contact-links">
+          {whatsappContacts.map(({ number, label }) => (
+            <a
+              key={number}
+              className="contact-link"
+              href={`https://wa.me/${number}`}
+              target="_blank"
+              rel="noopener noreferrer"
+              aria-label={`Consultar por WhatsApp al ${label}`}
+            >
+              {label} <span aria-hidden="true">↗</span>
+            </a>
+          ))}
+        </div>
+      </div>
+    </section>
     <footer className="footer dark"><a className="brand-logo" href="#inicio" aria-label="KOZMO, inicio"><Image src="/images/kozmo/logo-original.png" width={58} height={55} alt="" /></a><span>{product.name.toUpperCase()}</span><a href="#inicio">Volver arriba ↑</a></footer>
   </main>;
 }
