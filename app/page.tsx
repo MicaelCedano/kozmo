@@ -1,4 +1,5 @@
 import Image from "next/image";
+import { ArrowUpRight, MessageCircle } from "lucide-react";
 import { MotionDirector } from "@/components/motion-director";
 import { ProductImage } from "@/components/product-image";
 import { InTheBox } from "@/components/InTheBox";
@@ -35,26 +36,31 @@ export default function Home() {
         <figure data-reveal><div className="model-photo"><Image src="/images/kozmo/normal-azul.png" alt={`Vista posterior de ${modelNames.ultra} azul`} fill sizes="(max-width: 700px) 100vw, 45vw" /></div><figcaption><span>{modelNames.ultra}</span><span>Azul</span></figcaption></figure>
       </div>
     </section>
-    <section id="contacto" className="closing dark section-pad">
+    <section className="closing dark section-pad">
       <div data-reveal><span className="index">KOZMO PAD / KOZMO PAD ULTRA</span><h2>Una nueva forma<br />de verlo todo.</h2></div>
       <ProductImage name="closing" className="closing-photo" />
-      <div className="contact" data-reveal>
-        <h3>KOZMO PAD Y PAD ULTRA</h3>
-        <p>Consulta por WhatsApp</p>
-        <div className="contact-links">
-          {whatsappContacts.map(({ number, label }) => (
-            <a
-              key={number}
-              className="contact-link"
-              href={`https://wa.me/${number}`}
-              target="_blank"
-              rel="noopener noreferrer"
-              aria-label={`Consultar por WhatsApp al ${label}`}
-            >
-              {label} <span aria-hidden="true">↗</span>
-            </a>
-          ))}
+      <div id="contacto" className="contact" data-reveal>
+        <div className="contact-copy">
+          <h3>Hablemos por WhatsApp</h3>
+          <p>Consulta disponibilidad y detalles de KOZMO Pad y KOZMO Pad Ultra.</p>
         </div>
+        <ul className="contact-links" role="list">
+          {whatsappContacts.map(({ number, label }) => (
+            <li key={number}>
+              <a
+                className="contact-link"
+                href={`https://wa.me/${number}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                aria-label={`Escribir por WhatsApp al ${label}`}
+              >
+                <MessageCircle className="contact-link-icon" size={20} strokeWidth={1.75} aria-hidden="true" />
+                <span>{label}</span>
+                <ArrowUpRight className="contact-link-arrow" size={18} strokeWidth={1.75} aria-hidden="true" />
+              </a>
+            </li>
+          ))}
+        </ul>
       </div>
     </section>
     <footer className="footer dark"><a className="brand-logo" href="#inicio" aria-label="KOZMO, inicio"><Image src="/images/kozmo/logo-original.png" width={58} height={55} alt="" /></a><span>{product.name.toUpperCase()}</span><a href="#inicio">Volver arriba ↑</a></footer>
