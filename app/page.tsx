@@ -24,7 +24,7 @@ export default function Home() {
       <HeroShowcase />
       <a className="discover hero-intro" href="#presentacion">Descubrir <span aria-hidden="true">↓</span></a>
     </section>
-    <section id="presentacion" className="intro light section-pad"><div className="section-heading" data-reveal><span className="index">01 / PRESENTACIÓN</span><h2>Dos maneras<br />de destacar.</h2></div><div className="intro-models" data-reveal><figure><div className="model-photo model-photo-pro"><Image src="/images/kozmo/pro-gris.png" alt={`${modelNames.pad} gris`} fill sizes="(max-width: 700px) 45vw, 45vw" /></div><figcaption>{modelNames.pad}</figcaption></figure><figure><div className="model-photo"><Image src="/images/kozmo/normal-azul.png" alt={`${modelNames.ultra} azul`} fill sizes="(max-width: 700px) 45vw, 45vw" /></div><figcaption>{modelNames.ultra}</figcaption></figure></div><p className="caption" data-reveal>Una nueva perspectiva, desde cualquier ángulo.</p></section>
+    <section id="presentacion" className="intro light section-pad"><div className="section-heading" data-reveal><span className="index">01 / PRESENTACIÓN</span><h2>Dos maneras<br />de destacar.</h2></div><div className="intro-models" data-reveal><figure><div className="model-photo model-photo-pro"><Image src="/images/kozmo/pro-gris.webp" alt={`${modelNames.pad} gris`} fill sizes="(max-width: 700px) 45vw, 45vw" /></div><figcaption>{modelNames.pad}</figcaption></figure><figure><div className="model-photo"><Image src="/images/kozmo/normal-azul.webp" alt={`${modelNames.ultra} azul`} fill sizes="(max-width: 700px) 45vw, 45vw" /></div><figcaption>{modelNames.ultra}</figcaption></figure></div><p className="caption" data-reveal>Una nueva perspectiva, desde cualquier ángulo.</p></section>
     <section id="pantalla" className="display-story dark"><div className="display-sticky"><div className="display-copy" data-reveal><span className="index">03 / PANTALLA</span><h2>Todo merece<br />verse así.</h2></div><ProductImage name="display" className="display-photo" /></div></section>
     <ColorSelector />
     <InTheBox />
@@ -32,8 +32,8 @@ export default function Home() {
     <section className="models dark section-pad" aria-labelledby="models-title">
       <div data-reveal><span className="index">KOZMO / MODELOS</span><h2 id="models-title">Dos modelos.<br />Una misma visión.</h2></div>
       <div className="models-grid">
-        <figure data-reveal><div className="model-photo model-photo-pro"><Image src="/images/kozmo/pro-gris.png" alt={`Vista posterior de ${modelNames.pad} gris`} fill sizes="(max-width: 700px) 100vw, 45vw" /></div><figcaption><span>{modelNames.pad}</span><span>Gris</span></figcaption></figure>
-        <figure data-reveal><div className="model-photo"><Image src="/images/kozmo/normal-azul.png" alt={`Vista posterior de ${modelNames.ultra} azul`} fill sizes="(max-width: 700px) 100vw, 45vw" /></div><figcaption><span>{modelNames.ultra}</span><span>Azul</span></figcaption></figure>
+        <figure data-reveal><div className="model-photo model-photo-pro"><Image src="/images/kozmo/pro-gris.webp" alt={`Vista posterior de ${modelNames.pad} gris`} fill sizes="(max-width: 700px) 100vw, 45vw" /></div><figcaption><span>{modelNames.pad}</span><span>Gris</span></figcaption></figure>
+        <figure data-reveal><div className="model-photo"><Image src="/images/kozmo/normal-azul.webp" alt={`Vista posterior de ${modelNames.ultra} azul`} fill sizes="(max-width: 700px) 100vw, 45vw" /></div><figcaption><span>{modelNames.ultra}</span><span>Azul</span></figcaption></figure>
       </div>
     </section>
     <section className="closing dark section-pad">

@@ -27,7 +27,7 @@ export const product = {
   ],
   // Las variantes se editan por separado para cada modelo; los tonos pueden diferir del producto físico.
   colors: [
-    { id: "blue", name: "Blue", spanish: "Azul", padImage: "/images/kozmo/colors/blue.webp", ultraImage: "/images/kozmo/normal-azul.png" },
+    { id: "blue", name: "Blue", spanish: "Azul", padImage: "/images/kozmo/colors/blue.webp", ultraImage: "/images/kozmo/normal-azul.webp" },
     { id: "black", name: "Black", spanish: "Negro", padImage: "/images/kozmo/colors/black.webp", ultraImage: "/images/kozmo/colors/pad-black.webp" },
     { id: "silver", name: "Silver", spanish: "Plata", padImage: "/images/kozmo/colors/silver.webp", ultraImage: "/images/kozmo/colors/pad-silver.webp" },
     { id: "orange", name: "Orange", spanish: "Naranja", padImage: "/images/kozmo/colors/orange.webp", ultraImage: "/images/kozmo/colors/pad-orange.webp" },
